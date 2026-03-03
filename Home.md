@@ -2,7 +2,9 @@
 
 ## Project Information
 **Project:** Health-AI ML Learning Tool (Erasmus+ KA220-HED)
+
 **Stakeholder/Advisor:** Dr. Sevgi Koyuncu Tunç
+
 **Institution:** Çankaya University 
 
 ## Team Members and Roles
