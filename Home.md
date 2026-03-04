@@ -59,7 +59,7 @@ The system stores:
 | Şahin Erşan | QA / Documentation Lead, Developer |
 | Özgün Soykök | UX Designer, Developer |
 | Ceren Tekin | Lead Developer |
-| İsmail Doğan | Scrum Master, Developer |
+| İsmail Doğan | Scrum Master |
 
 ---
 
