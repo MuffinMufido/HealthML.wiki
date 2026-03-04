@@ -1,18 +1,108 @@
-# Team Directory
+# HealthML Project Wiki
 
-## Project Information
-**Project:** Health-AI ML Learning Tool (Erasmus+ KA220-HED)
+Welcome to the documentation page of the **HealthML – Healthcare Machine Learning Platform** project.
 
-**Stakeholder/Advisor:** Dr. Sevgi Koyuncu Tunç
+This wiki contains the project overview, team structure, and weekly meeting notes.
 
-**Institution:** Çankaya University 
+---
 
-## Team Members and Roles
+## Project Overview
 
-| Name | Role | Responsibilities | GitHub Handle |
-| :--- | :--- | :--- | :--- |
-| **[Student Name 1]** | Project Manager / Scrum Master | Sprint planning, Jira board management, unblocking team members, documentation. | `@github-handle1` |
-| **[Student Name 2]** | Frontend Developer | React 18 + Vite setup, UI/UX implementation from Figma, state management. | `@github-handle2` |
-| **[Student Name 3]** | Backend Developer | FastAPI architecture, REST endpoints, data preprocessing pipelines. | `@github-handle3` |
-| **[Student Name 4]** | ML Engineer | scikit-learn model integration, SMOTE logic, model evaluation matrix. | `@github-handle4` |
-| **[Student Name 5]** | QA & Accessibility Lead | Lighthouse/axe testing, usability testing coordination (Google Forms/Maze). | `@github-handle5` |
+HealthML is a machine learning platform designed to analyze healthcare datasets and support early disease detection using interpretable machine learning models.
+
+The system allows users to:
+
+- Select a clinical domain
+- Upload patient datasets (CSV)
+- Configure preprocessing strategies
+- Train machine learning models
+- Evaluate model performance
+- Generate a downloadable report
+
+---
+
+## System Architecture
+
+The system consists of four main layers.
+
+**Client Layer**  
+React 18 + Vite user interface responsible for domain selection, dataset upload, configuration, and visualization.
+
+**Backend Layer**  
+FastAPI REST API responsible for dataset handling, preprocessing configuration, model training, and prediction endpoints.
+
+**ML Engine**  
+Machine learning models implemented using scikit-learn including:
+
+- KNN  
+- SVM  
+- Decision Tree  
+- Random Forest  
+- Logistic Regression  
+- Naive Bayes  
+
+**Data & Artifacts**
+
+The system stores:
+
+- Temporary CSV datasets  
+- Trained model artifacts  
+- Generated PDF reports  
+
+---
+
+# Team Members and Roles
+
+| Name | Role |
+|-----|-----|
+| Mustafa Faruk Ekşi | Product Owner |
+| Şahin Erşan | QA / Documentation Lead, Developer |
+| Özgün Soykök | UX Designer, Developer |
+| Ceren Tekin | Lead Developer |
+| İsmail Doğan | Scrum Master, Developer |
+
+---
+
+## Role Responsibilities
+
+| Role | Responsibilities |
+|-----|-----|
+| Product Owner | Writes and refines user stories, prioritizes the backlog, approves completion criteria |
+| UX Designer | Designs user interface layouts and interaction flows |
+| Lead Developer | Defines technical architecture decisions, performs code review, approves GitHub merges |
+| Scrum Master | Runs stand-ups, maintains the Jira board, removes blockers, coordinates sprint progress |
+| Developer | Reviews user stories, estimates tasks, and implements features |
+| QA / Documentation Lead | Writes test cases, performs manual testing, maintains GitHub Wiki, and prepares documentation |
+
+---
+
+# Week 1 Meeting Notes
+
+**Date:** 19 February 2026
+
+## Topics Discussed
+
+- Review of project requirements defined by the course
+- Understanding the healthcare machine learning pipeline
+- Definition of the system architecture
+- Creation of Jira backlog and sprint structure
+- Definition of the 20 healthcare domains
+- Planning of UI wireframes
+
+## Course Constraints
+
+The following technologies and structure are defined by the course project requirements and must be used in the implementation:
+
+- FastAPI for backend API
+- React + Vite for frontend interface
+- scikit-learn for machine learning models
+- Jira Scrum board for project management
+- GitHub repository and wiki for documentation
+
+## Sprint 1 Deliverables
+
+- System architecture diagram  
+- Domain coverage plan  
+- Jira backlog with user stories and story points  
+- GitHub repository and GitHub Wiki  
+- Figma UI wireframes
