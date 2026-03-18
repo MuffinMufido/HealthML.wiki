@@ -76,9 +76,9 @@ The system stores:
 
 ---
 
-# Week 1 Meeting Notes
+# Sprint 1 Meeting Notes
 
-**Date:** 19 February 2026
+**Date:** 19 February 2026 - 4 March 2026
 
 ## Topics Discussed
 
@@ -106,3 +106,20 @@ The following technologies and structure are defined by the course project requi
 - Jira backlog with user stories and story points  
 - GitHub repository and GitHub Wiki  
 - Figma UI wireframes
+
+# Sprint 2 Meeting Notes
+**Date:** 4 March 2026 - 18 March 2026
+
+## Topics Discussed
+
+- Step 1–3 demo-ready kapsamı netleştirildi
+- Column Mapper validate→save ve Step 3 gate kuralları kesinleştirildi
+- CSV upload valid/invalid + friendly errors kabul kriterleri yazıldı
+- Step 3 preprocessing: split + missing values + normalization + SMOTE (training only) doğrulandı
+- Screenshot-based PDF report formatı netleştirildi (cover + Step 1/2/3)
+
+## Sprint 2 Deliverables
+
+- Working Steps 1–3 (UI + backend)
+- Screenshot-based PDF report (Steps 1–3)
+- Test report + weekly progress report 
