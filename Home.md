@@ -123,3 +123,22 @@ The following technologies and structure are defined by the course project requi
 - Working Steps 1–3 (UI + backend)
 - Screenshot-based PDF report (Steps 1–3)
 - Test report + weekly progress report 
+
+# Sprint 3 Meeting Notes
+
+**Date:** 18 March 2026 – 1 April 2026
+
+## Topics Discussed
+
+- Locked Steps 4–5 scope: model choice, parameters, train, metrics, ROC, confusion matrix, comparison.
+- Backend: Train API for six models; returns metrics, ROC, confusion matrix, latency, clinical flags (simulated pipeline).
+- Frontend: Live train results (no mocks), thresholds/colours, comparison table, auto-retrain debounce, KNN redraw timing.
+- Evidence: Sprint 3 screenshots + PDF report; automated UI/API checks.
+- Docs: README/SETUP match actual Node/Express + React/Vite stack; repo tidy for clone-and-run.
+
+## Sprint 3 Deliverables
+
+- Working Steps 4–5 (UI + API).
+- Screenshot PDF (Steps 4–5).
+- Test/evidence (scripts or run log; Wiki if required).
+- Run instructions (+ demo link if deployed).
