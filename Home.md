@@ -29,7 +29,10 @@ The system consists of four main layers.
 React 18 + Vite user interface responsible for domain selection, dataset upload, configuration, and visualization.
 
 **Backend Layer**  
-FastAPI REST API responsible for dataset handling, preprocessing configuration, model training, and prediction endpoints.
+Node.js + Express API responsible for dataset handling, upload/mapping/preparation orchestration, and routing requests to the ML service.
+
+**ML Service Layer**  
+Python FastAPI service responsible for model training, explainability, fairness analysis, and certificate generation.
 
 **ML Engine**  
 Machine learning models implemented using scikit-learn including:
@@ -142,3 +145,51 @@ The following technologies and structure are defined by the course project requi
 - Screenshot PDF (Steps 4–5).
 - Test/evidence (scripts or run log; Wiki if required).
 - Run instructions (+ demo link if deployed).
+
+# Sprint 4 Meeting Notes
+
+**Date:** 1 April 2026 - 15 April 2026
+
+## Topics Discussed
+
+- Sprint 4 scope finalized: Step 6 (Explainability) and Step 7 (Ethics & Bias).
+- Clinical sense-check logic and domain mapping reviewed for multi-domain consistency.
+- Fairness/bias thresholds and subgroup table behavior aligned with acceptance criteria.
+- Certificate generation flow validated end-to-end (frontend -> backend -> ML service -> PDF).
+- Sprint 4 acceptance tests reviewed and stabilized against real product behavior.
+
+## Sprint 4 Deliverables
+
+- Working Steps 6–7 integrated into the full pipeline.
+- Sprint 4 report package with evidence screenshots.
+- Acceptance/regression test evidence for explainability, ethics, and certificate generation.
+- Jira updates for closure of Sprint 4 findings and fixes.
+
+# Sprint 5 Meeting Notes
+
+**Date:** 15 April 2026 - 29 April 2026
+
+## Topics Discussed
+
+- Final sprint objective defined: polish, usability, accessibility, performance, and delivery readiness.
+- Week 10 deliverables checklist mapped to owners and Jira stories/tasks.
+- User testing protocol (T1-T7), participant criteria, and success criteria reviewed.
+- Lighthouse and live demo evidence requirements aligned with showcase expectations.
+- Submission traceability workflow finalized: Jira issue -> proof artifact -> closure note.
+
+## Sprint 5 Deliverables
+
+- Sprint 5 Backlog (Jira): remaining bugs, polish tasks, user testing stories, Docker story, documentation stories.
+- User Testing Report (PDF): participant profile, 7-task completion, observations, SUS score.
+- Signed Consent Forms (PDF): participant consent for video/observation.
+- Usability Test Video (MP4): one participant completing Tasks T1-T7.
+- Lighthouse Report Screenshot (PNG/PDF): performance, accessibility, best practices, SEO.
+- Accessibility Fix Log (GitHub Wiki): violation-by-violation fix record.
+- Bug Fix Log (Jira/Wiki): Sprint 4 retrospective bugs closed or documented.
+- Week Progress Report (PDF/Wiki): burndown, testing status, performance scores, Docker status.
+
+## Sprint 5 Status Summary
+
+- Jira Sprint 5 backlog is structured under all 8 epics with story points and owners.
+- Core delivery artifacts are collected in the Sprint 5 submission folder.
+- Final documentation closure focuses on Accessibility Fix Log, Bug Fix Log, and progress report traceability.
