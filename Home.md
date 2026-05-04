@@ -1,6 +1,7 @@
 # HealthML Project Wiki
 
 > **Group:** KaraKartallar  
+
 > **Course:** SENG 430 — Software Quality Assurance Laboratory
    
 > **Instructor:** Dr. Sevgi KOYUNCU TUNÇ.
@@ -8,6 +9,7 @@
 > **Assistant:** Dr. Buse EROL ESİRİK. 
  
 > **University:** Çankaya University — Spring 2026  
+
 > **Live App:** [healthml.com.tr](http://www.healthml.com.tr/)  
 > **Repository:** [github.com/MuffinMufido/HealthML](https://github.com/MuffinMufido/HealthML)
 
